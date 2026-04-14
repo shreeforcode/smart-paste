@@ -1,0 +1,9 @@
+openai
+keyboard
+mss
+pyautogui
+pyperclip
+Pillow
+python-dotenv
+customtkinter
+pystray

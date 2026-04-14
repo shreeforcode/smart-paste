@@ -1,0 +1,9 @@
+{
+  "email": "yourname@example.com",
+  "phone": "+1-555-000-0000",
+  "linkedin": "https://linkedin.com/in/your-profile",
+  "pitch_short": "YourProduct by YourCompany — a one-sentence description of what your product does and the core value it delivers.",
+  "pitch_email": "Hi [Recipient Name],\n\nGreat speaking with you.\n\nI wanted to share a quick overview of what we're building at [Your Company].\n\nProblem → Solution:\n\n• [Pain point 1]: [Brief description of the problem]\n→ [Your solution]: [How your product addresses it]\n\n• [Pain point 2]: [Brief description of the problem]\n→ [Your solution]: [How your product addresses it]\n\n• [Pain point 3]: [Brief description of the problem]\n→ [Your solution]: [How your product addresses it]\n\nI've attached a short walkthrough — would love your thoughts.\n\nBest,\n[Your Name]",
+  "intro": "Hey! I'm [Your Name], founder of [Your Company]. We build [what you build] for [your target audience].",
+  "follow_up": "Just following up on my previous message. Would love to hear your thoughts when you get a chance."
+}
